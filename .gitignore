@@ -1,0 +1,5 @@
+data/
+textures/*_16k*
+textures/*_32ppd*
+*.blend1
+__pycache__/
